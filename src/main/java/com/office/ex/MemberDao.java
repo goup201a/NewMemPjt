@@ -143,7 +143,7 @@ public class MemberDao {
 			
 			// 5. 일꾼에게 데이터 주입
 			pstmt.setString(1, memMail);
-			pstmt.setString(1, memId);
+			pstmt.setString(2, memId); // 1이 아니라 2인 상태였음
 			
 			// 6. 일꾼에게 업무 지시
 			result = pstmt.executeUpdate();
