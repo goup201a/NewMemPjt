@@ -1,0 +1,18 @@
+# Java
+*.class
+
+# Build
+/build/
+/bin/
+/target/
+
+# Eclipse
+.metadata/
+Servers/
+
+# MySQL JDBC Driver
+mysql-connector-j-*.jar
+
+# OS
+.DS_Store
+Thumbs.db
